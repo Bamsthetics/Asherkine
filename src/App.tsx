@@ -3,12 +3,6 @@ import { MotionConfig } from 'motion/react';
 import { Placeholder } from './components/Placeholder';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { ImpactMetrics } from './components/ImpactMetrics';
-import { FeaturedBrands } from './components/FeaturedBrands';
-import { Services } from './components/Services';
-import { Mission } from './components/Mission';
-import { Collaboration } from './components/Collaboration';
-import { Footer } from './components/Footer';
 
 function isPrototypeRoute(): boolean {
   const path = window.location.pathname.replace(/\/+$/, '').toLowerCase();
@@ -50,13 +44,7 @@ export default function App() {
         <Navbar />
         <main>
           <Hero />
-          <ImpactMetrics />
-          <FeaturedBrands />
-          <Services />
-          <Mission />
-          <Collaboration />
         </main>
-        <Footer />
       </div>
     </MotionConfig>
   );
